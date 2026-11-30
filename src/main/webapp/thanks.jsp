@@ -20,11 +20,11 @@
     <label>Date of Birth:</label>
     <span>${survey.user.dateOfBirth}</span><br>
     <label>Heard From:</label>
-    <span>${survey.heardFrom}</span><br>
+    <span>${survey.user.heardFrom}</span><br>
     <label>Updates:</label>
-    <span>${survey.wantsUpdates}</span><br>
+    <span>${survey.user.wantsUpdates}</span><br>
     <label>Contact Via:</label>
-    <span>${survey.contactVia}</span><br><br>
+    <span>${user.contactVia}</span><br><br>
 <p>To enter another email address, click on the Back
     button in your browser or the Return button shown
     below.</p>

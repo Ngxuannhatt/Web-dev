@@ -36,14 +36,20 @@ public class EmailListServlet extends HttpServlet  {
             String wantsUpdates = request.getParameter("wantsUpdates");
             String contactVia = request.getParameter("contactVia");
 
+
             // store data in User object and save User object in db
             User user = new User(firstName, lastName, email, dateOfBirth);
             Survey survey= new Survey(user,heardFrom, wantsUpdates, contactVia);
-//            UserDB.insert(user);
 
-            // set User object in request object and set URL
             request.setAttribute("survey", survey);
-            url = "/thanks.jsp";   // the "thanks" page
+            request.setAttribute("user", user);
+//            UserDB.insert(user);
+            url = "/survey.jsp";
+
+//            // set User object in request object and set URL
+//            request.setAttribute("survey", survey);
+//            url = "/thanks.jsp";   // the "thanks" page
+//            request.setAttribute("user", user);
         }
 
         // forward request and response objects to specified URL
